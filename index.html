@@ -189,5 +189,5 @@ function cu(el,v){const t0=performance.now();(function f(t){const p=Math.min(1,(
 PRE.then(j=>{const a=j.offres||[],v={o:a.length,s:new Set(a.map(x=>x.source||"Autre")).size,c:a.filter(x=>x.typeContrat=="CDI").length},mg=$("mg");
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();mg.querySelectorAll("strong").forEach(x=>cu(x,v[x.dataset.k]))}},{threshold:.4}).observe(mg)}).catch(()=>{});
 document.addEventListener("click",function(e){const a=e.target.closest("[data-ext]");if(a){e.preventDefault();const ld=document.getElementById("ld");ld.classList.add("on");setTimeout(()=>{window.open(a.href,"_blank","noopener");setTimeout(()=>ld.classList.remove("on"),200)},300)}});
-load(1);route()})();
+if(!location.hash||location.hash=="#recherche")history.replaceState(null,"","./");load(1);route()})();
 </script><div id="ld"><div class="ld-inner"><div class="ld-spinner"></div><p class="ld-txt">Redirection vers l'offre…</p></div></div><div class="toast" id="toast"></div></body></html>

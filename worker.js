@@ -222,6 +222,228 @@ return [...seen.values()];
 const alt0 = inner => { const m = /alt="Logo\s+([^"]+)"/i.exec(inner); return m ? strip(m[1]).replace(/\s+/g, " ").trim() : "" };
 
 
+/* ---------- Jobgether (API publique, SANS clé, SANS inscription — spécialisée IT/tech/IA/remote, OpenAPI 3.1) ---------- */
+async function jobgether({ q, km }) {
+  const kw = q || "developer", out = [];
+  for (const loc of ["strasbourg", "france"]) {
+    try {
+      const j = await http("https://jobgether.com/api/v1/jobs?keyword=" + encodeURIComponent(kw) + "&locations=" + loc + "&limit=25&sort=date");
+      for (const o of (j && j.jobs) || []) {
+        const lieu = o.location || o.city || loc;
+        const g = geo(lieu);
+        if (g && hav(HOME.lat, HOME.lon, g[0], g[1]) > km && loc !== "france") continue;
+        out.push({
+          titre: strip(o.title || ""), entreprise: o.company || "", lieu: cap(lieu), lat: g ? g[0] : null, lon: g ? g[1] : null,
+          typeContrat: contrat((o.contractType || "") + " " + (o.employmentType || "")), duree: o.employmentType || "",
+          salaire: o.salaryRange || "", exp: o.experience || "",
+          date: o.postedAt || o.createdAt || "", description: strip(o.description || "").slice(0, 1500),
+          url: o.url || "", secteur: (o.jobFunctions || [])[0] || "", rome: "", tt: /remote|télétravail/i.test((o.workModel || "") + " " + lieu),
+          source: "Jobgether (IT/IA)", srcUrl: "https://jobgether.com"
+        });
+      }
+    } catch (e) { /* loc non trouvée, on continue */ }
+  }
+  // dédupliquer par URL
+  const seen = new Map();
+  for (const o of out) if (o.url && !seen.has(o.url)) seen.set(o.url, o);
+  return [...seen.values()];
+}
+
+/* ---------- La Bonne Alternance (OPTIONNEL : LBA_API_KEY — alternance IT/dev/IA autour de Strasbourg, API publique beta.gouv.fr) ---------- */
+async function labonnealternance({ q, km, env }) {
+  // Codes ROME informatique : M1805 (dev), M1802 (expertise), M1801 (admin sys/réseau), M1806 (conseil), M1803 (direction SI), M1810 (data/IA)
+  const romes = "M1805,M1802,M1801,M1806,M1803,M1810";
+  const p = new URLSearchParams({ romes, latitude: String(HOME.lat), longitude: String(HOME.lon), radius: String(Math.min(50, km)), caller: "bjobs" });
+  const headers = { Accept: "application/json" };
+  if (env.LBA_API_KEY) headers["Authorization"] = "Bearer " + env.LBA_API_KEY;
+  const j = await http("https://api.apprentissage.beta.gouv.fr/api/v1/jobs/search?" + p, { headers });
+  const out = [];
+  for (const o of (j && j.jobs) || (j && j.matchas) || []) {
+    const e = o.company || o.entreprise || {};
+    const l = o.place || o.lieu || {};
+    const titre = o.title || o.intitule || "";
+    const w = nk(q).split(" ").filter(Boolean);
+    if (w.length && !w.every(x => nk(titre + " " + (e.name || e.enseigne || "") + " " + (o.description || "")).includes(x))) continue;
+    out.push({
+      titre, entreprise: e.name || e.enseigne || "", lieu: l.city || l.fullAddress || "Strasbourg",
+      lat: l.latitude || null, lon: l.longitude || null, typeContrat: "Alternance",
+      duree: o.duration || "", salaire: "", exp: o.diplomaLevel || "",
+      date: o.createdAt || o.dateCreation || "", description: strip(o.description || o.romeDetails?.definition || "").slice(0, 1500),
+      url: o.url || ("https://labonnealternance.apprentissage.beta.gouv.fr/recherche?romes=" + romes),
+      secteur: "Informatique / IA", rome: o.romeCode || "", tt: false,
+      source: "La Bonne Alternance (alternance IT)", srcUrl: "https://labonnealternance.apprentissage.beta.gouv.fr"
+    });
+  }
+  return out;
+}
+
+/* ---------- Remotive (API publique, SANS clé — remote tech/dev/design/marketing, max 4 appels/jour) ---------- */
+async function remotive({ q }) {
+  const j = await http("https://remotive.com/api/remote-jobs?limit=100");
+  const w = nk(q).split(" ").filter(Boolean), out = [];
+  for (const o of (j && j.jobs) || []) {
+    if (!o.title || !o.url) continue;
+    const txt = nk(o.title + " " + (o.company_name || "") + " " + (o.category || "") + " " + (o.tags || []).join(" "));
+    if (w.length && !w.every(x => txt.includes(x))) continue;
+    out.push({
+      titre: strip(o.title), entreprise: o.company_name || "", lieu: o.candidate_required_location || "Remote", lat: null, lon: null,
+      typeContrat: contrat(o.job_type || ""), duree: o.job_type || "",
+      salaire: o.salary || "", exp: "",
+      date: o.publication_date || "", description: strip(o.description || "").slice(0, 1500),
+      url: o.url, secteur: o.category || "", rome: "",
+      tt: true, source: "Remotive (remote tech)", srcUrl: "https://remotive.com"
+    });
+  }
+  return out;
+}
+
+/* ---------- Jobicy (API publique, SANS clé — remote jobs, filtre geo/industry) ---------- */
+async function jobicy({ q }) {
+  const out = [];
+  for (const industry of ["engineering", "marketing", "design", "customer-support", "management-finance"]) {
+    try {
+      const j = await http("https://jobicy.com/api/v2/remote-jobs?count=50&geo=europe&industry=" + industry);
+      for (const o of (j && j.jobs) || []) {
+        if (!o.jobTitle || !o.url) continue;
+        const txt = nk(o.jobTitle + " " + (o.companyName || "") + " " + (o.jobIndustry || ""));
+        const w = nk(q).split(" ").filter(Boolean);
+        if (w.length && !w.every(x => txt.includes(x))) continue;
+        out.push({
+          titre: strip(o.jobTitle), entreprise: o.companyName || "", lieu: o.jobGeo || "Remote Europe", lat: null, lon: null,
+          typeContrat: contrat(o.jobType || ""), duree: o.jobType || "",
+          salaire: (o.annualSalaryMin && o.annualSalaryMax) ? `${o.annualSalaryMin}–${o.annualSalaryMax} ${o.salaryCurrency || "USD"} / an` : "",
+          exp: o.jobLevel || "",
+          date: o.pubDate || "", description: strip(o.jobExcerpt || o.jobDescription || "").slice(0, 1500),
+          url: o.url, secteur: o.jobIndustry || "", rome: "",
+          tt: true, source: "Jobicy (remote Europe)", srcUrl: "https://jobicy.com"
+        });
+      }
+    } catch (e) { /* industry non trouvée */ }
+  }
+  const seen = new Map();
+  for (const o of out) if (o.url && !seen.has(o.url)) seen.set(o.url, o);
+  return [...seen.values()];
+}
+
+/* ---------- Himalayas (API publique, SANS clé — 95 000+ remote jobs, filtre country/keyword) ---------- */
+async function himalayas({ q }) {
+  const out = [], w = nk(q).split(" ").filter(Boolean);
+  for (let page = 1; page <= 3; page++) {
+    try {
+      const kw = q || "developer";
+      const j = await http("https://himalayas.app/jobs/api/search?q=" + encodeURIComponent(kw) + "&country=FR&sort=recent&page=" + page + "&limit=20");
+      for (const o of (j && j.jobs) || (j && j.data) || []) {
+        if (!o.title) continue;
+        out.push({
+          titre: strip(o.title), entreprise: o.companyName || (o.company && o.company.name) || "", lieu: o.location || "Remote",
+          lat: null, lon: null, typeContrat: contrat(o.employmentType || ""), duree: o.employmentType || "",
+          salaire: (o.minSalary && o.maxSalary) ? `${o.minSalary}–${o.maxSalary} ${o.salaryCurrency || "USD"} / an` : "",
+          exp: o.seniority || "",
+          date: o.pubDate || o.postedAt || "", description: strip(o.excerpt || o.description || "").slice(0, 1500),
+          url: o.applicationUrl || o.url || ("https://himalayas.app/jobs/" + (o.slug || "")),
+          secteur: o.categories ? o.categories[0] : "", rome: "",
+          tt: true, source: "Himalayas (remote world)", srcUrl: "https://himalayas.app"
+        });
+      }
+    } catch (e) { break; }
+  }
+  return out;
+}
+
+/* ---------- Working Nomads (API publique, SANS clé — remote jobs catégorisées) ---------- */
+async function workingnomads({ q }) {
+  const j = await http("https://www.workingnomads.com/api/exposed_jobs/");
+  const w = nk(q).split(" ").filter(Boolean), out = [];
+  for (const o of (Array.isArray(j) ? j : (j && j.jobs) || [])) {
+    if (!o.title || !o.url) continue;
+    const txt = nk(o.title + " " + (o.company_name || "") + " " + (o.category_name || ""));
+    if (w.length && !w.every(x => txt.includes(x))) continue;
+    out.push({
+      titre: strip(o.title), entreprise: o.company_name || "", lieu: o.location || "Remote", lat: null, lon: null,
+      typeContrat: "", duree: "",
+      salaire: "", exp: "",
+      date: o.pub_date || "", description: strip(o.description || "").slice(0, 1500),
+      url: o.url, secteur: o.category_name || "", rome: "",
+      tt: true, source: "Working Nomads (remote)", srcUrl: "https://www.workingnomads.com"
+    });
+  }
+  return out;
+}
+
+/* ---------- RemoteJobs.org (API publique, SANS clé, pagination offset, 800+ offres) ---------- */
+async function remotejobsorg({ q }) {
+  const out = [], w = nk(q).split(" ").filter(Boolean);
+  for (let off = 0; off < 150; off += 50) {
+    try {
+      const p = new URLSearchParams({ limit: "50", offset: String(off) });
+      if (q) p.set("q", q);
+      const j = await http("https://remotejobs.org/api/v1/jobs?" + p);
+      const arr = (j && j.jobs) || (j && j.data) || [];
+      for (const o of arr) {
+        if (!o.title) continue;
+        out.push({
+          titre: strip(o.title), entreprise: (o.company && o.company.name) || "", lieu: o.location || "Remote", lat: null, lon: null,
+          typeContrat: contrat(o.type || ""), duree: o.type || "",
+          salaire: "", exp: "",
+          date: o.posted_at || "", description: strip(o.description || "").slice(0, 1500),
+          url: o.url || o.apply_url || "", secteur: (o.category && o.category.name) || "", rome: "",
+          tt: true, source: "RemoteJobs.org", srcUrl: "https://remotejobs.org"
+        });
+      }
+      if (arr.length < 50) break;
+    } catch (e) { break; }
+  }
+  return out;
+}
+
+/* ---------- Remotewx (API publique, SANS clé — remote listings) ---------- */
+async function remotewx({ q }) {
+  const j = await http("https://remotewx.com/api");
+  const w = nk(q).split(" ").filter(Boolean), out = [];
+  for (const o of (Array.isArray(j) ? j : (j && j.jobs) || [])) {
+    if (!o.title || !o.url) continue;
+    const txt = nk(o.title + " " + (o.company || o.company_name || "") + " " + (o.category || ""));
+    if (w.length && !w.every(x => txt.includes(x))) continue;
+    out.push({
+      titre: strip(o.title), entreprise: o.company || o.company_name || "", lieu: o.region || "Remote", lat: null, lon: null,
+      typeContrat: contrat(o.type || ""), duree: o.type || "",
+      salaire: "", exp: "",
+      date: o.date || o.pub_date || "", description: strip(o.description || "").slice(0, 1500),
+      url: o.url, secteur: o.category || "", rome: "",
+      tt: true, source: "Remotewx", srcUrl: "https://remotewx.com"
+    });
+  }
+  return out;
+}
+
+/* ---------- The Muse (API publique, SANS clé pour requêtes basiques — tech jobs) ---------- */
+async function themuse({ q }) {
+  const out = [], w = nk(q).split(" ").filter(Boolean);
+  for (let page = 0; page < 3; page++) {
+    try {
+      const p = new URLSearchParams({ page: String(page), descending: "true" });
+      if (q) p.set("category", "Engineering");
+      const j = await http("https://www.themuse.com/api/public/jobs?" + p);
+      for (const o of (j && j.results) || []) {
+        if (!o.name) continue;
+        const locs = (o.locations || []).map(l => l.name).join(", ") || "Remote";
+        const txt = nk(o.name + " " + (o.company && o.company.name || "") + " " + locs);
+        if (w.length && !w.every(x => txt.includes(x))) continue;
+        out.push({
+          titre: strip(o.name), entreprise: (o.company && o.company.name) || "", lieu: locs, lat: null, lon: null,
+          typeContrat: "", duree: (o.levels || []).map(l => l.name).join(", "),
+          salaire: "", exp: (o.levels || []).map(l => l.name).join(", "),
+          date: o.publication_date || "", description: strip(o.contents || "").slice(0, 1500),
+          url: (o.refs && o.refs.landing_page) || "", secteur: (o.categories || []).map(c => c.name).join(", "), rome: "",
+          tt: /remote/i.test(locs), source: "The Muse (tech)", srcUrl: "https://www.themuse.com"
+        });
+      }
+      if (!j || !j.results || j.results.length < 20) break;
+    } catch (e) { break; }
+  }
+  return out;
+}
+
 /* ---------- RemoteOK (API JSON publique, SANS clé — attribution : on garde le lien vers l'offre d'origine) ---------- */
 async function remoteok({ q }) {
   if (!nk(q)) return [];                       // sans mot-clé : ~100 offres mondiales, du bruit pour une recherche locale
@@ -306,15 +528,27 @@ async function cspOpen({ q, km, env }) {
 
 const buildSources = env => {
   const s = [
+    /* ── Sources locales / France ── */
     { nom: "Bundesagentur", run: bundesagentur },
     { nom: "Arbeitnow", run: arbeitnow },
     { nom: "Eurométropole de Strasbourg", run: kiosk },
     { nom: "JobPublic", run: jobpublic },
     { nom: "Choisir le Service Public", run: cspOpen },
-    { nom: "RemoteOK", run: remoteok }
+    { nom: "Jobgether", run: jobgether },
+    /* ── Sources remote / tech / monde ── */
+    { nom: "RemoteOK", run: remoteok },
+    { nom: "Remotive", run: remotive },
+    { nom: "Jobicy", run: jobicy },
+    { nom: "Himalayas", run: himalayas },
+    { nom: "Working Nomads", run: workingnomads },
+    { nom: "RemoteJobs.org", run: remotejobsorg },
+    { nom: "Remotewx", run: remotewx },
+    { nom: "The Muse", run: themuse }
   ];
+  /* ── Sources optionnelles (clés env) ── */
   if (env.FT_CLIENT_ID && env.FT_CLIENT_SECRET) s.push({ nom: "France Travail", run: francetravail });
   if (env.ADZUNA_ID && env.ADZUNA_KEY) s.push({ nom: "Adzuna", run: adzuna });
+  if (env.LBA_API_KEY) s.push({ nom: "La Bonne Alternance", run: labonnealternance });
   return s;
 };
 

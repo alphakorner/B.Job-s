@@ -115,7 +115,7 @@ footer{background:var(--ps);color:var(--tint);padding:3rem 0 2.2rem;font-size:.9
 <button class="top" id="tp" aria-label="Retour en haut"><svg class="i"><use href="#a"/></svg></button>
 <div class="md" id="md" role="dialog" aria-modal="true" aria-label="Détail de l’offre"><div class="mp" id="mp"></div></div><div id="tst" role="status"></div>
 <script>
-(()=>{const API="https://rechercheemploi.strassweb67.workers.dev/search";let LAT=48.6083,LON=7.7467,GEO_OK=0;const$=i=>document.getElementById(i);
+(()=>{const API="https://rechercheemploi.strassweb67.workers.dev/search";let LAT=48.6083,LON=7.7467,GEO_OK=0;const $=i=>document.getElementById(i);
 const S={ct:new Set,src:new Set,sort:"auto",shown:12,fav:new Set,exc:{pays:new Set,src:new Set,ct:new Set},onlySal:0,noAnon:0,onlyTT:0,noTT:0,km:50,open:0,maxAge:0};let O=[],V=[],FAIL=0,LOADING=0;
 function geoAsk(){if(!navigator.geolocation||GEO_OK)return;navigator.geolocation.getCurrentPosition(p=>{LAT=p.coords.latitude;LON=p.coords.longitude;GEO_OK=1;if(O.length){O.forEach(o=>{if(o.g){const km2=Math.round(hav(parseFloat(o.lat||0),parseFloat(o.lon||0)));o.km=km2}});S.shown=12;draw()}},{},{enableHighAccuracy:true,timeout:8000})}
 

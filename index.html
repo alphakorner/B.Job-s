@@ -175,7 +175,7 @@ $("sf").onsubmit=e=>{e.preventDefault();load()};$("sort").value=S.sort;$("sort")
 const hd=$("hd"),sc=()=>hd.classList.toggle("is-scrolled",scrollY>8);addEventListener("scroll",sc,{passive:true});sc();
 
 const tp=$("tp"),sc2=()=>tp.classList.toggle("on",scrollY>600);addEventListener("scroll",sc2,{passive:true});sc2();tp.onclick=()=>scrollTo({top:0,behavior:"smooth"});
-function apply(h){if(!["cdi","deb","pay","rec"].includes(h))return;S.ct.clear();S.src.clear();S.deb=0;S.sal=0;S.since=0;S.tt=0;S.sort="date";S.shown=12;if(h=="cdi")S.ct.add("CDI");if(h=="deb")S.deb=1;if(h=="pay"){S.sal=1;S.sort="sal"}$("sort").value=S.sort;if(!LOADING){chips();draw()}}
+function apply(h){if(!["cdi","deb","pay","rec"].includes(h))return;S.ct.clear();S.src.clear();for(const g of["pays","src","ct"])S.exc[g].clear();S.onlySal=0;S.noAnon=0;S.onlyTT=0;S.noTT=0;S.sort="date";S.shown=12;if(h=="cdi"){S.exc.ct=new Set(["CDD","Mission","Alternance","Autre"])}if(h=="pay"){S.onlySal=1;S.sort="sal"}if(h=="rec"){S.maxAge=7}$("sort").value=S.sort;saveF();if(!LOADING){chips();draw()}}
 const vh=$("v-home"),vs=$("v-search"),T0=document.title;
 function route(){const h=decodeURIComponent(location.hash.slice(1)),s=h=="recherche"||["cdi","deb","pay","rec"].includes(h);
 vh.classList.toggle("on",!s);vs.classList.toggle("on",s);document.title=s?"Rechercher une offre | B.Job’s":T0;

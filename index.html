@@ -127,7 +127,7 @@ const nt=s=>{s=dec(s).replace(/\s+/g," ").trim();if(s.replace(/[^A-Za-zÀ-ÿ]/g,
 function map(j){O=(j.offres||[]).map((x,i)=>{const sn=x.source||"Autre",km=x.lat?Math.round(hav(x.lat,x.lon)):0,dt=x.date?new Date(x.date):null,d=dt&&!isNaN(dt)?Math.max(0,Math.floor((Date.now()-dt)/864e5)):null;return{i,t:nt(x.titre),c:dec(x.entreprise)||"Entreprise non communiquée",v:x.tt&&!x.lat?"Télétravail":cap(dec(x.lieu).replace(/^\d+\s*-\s*/,"")),ct:x.typeContrat=="CDI"?"CDI":x.typeContrat=="CDD"?"CDD":x.typeContrat=="MIS"?"Mission":x.typeContrat=="Alternance"?"Alternance":"Autre",h:dec(x.duree||""),sal:x.salaire||"Non précisé",sa:annual(x.salaire),ex:exp(x.exp),d,desc:dec(x.description||x.extrait||""),url:x.url,sn,km,g:!!x.lat,de:/Allemagne|Bundesagentur/.test(sn),tt:!!x.tt,u:x.url||sn}})}
 const nz=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
 let STAT=null;const stat=()=>STAT||(STAT=fetch("offres.json").then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({offres:[]})));
-const raw=q=>Promise.allSettled([fetch(API+"?q="+encodeURIComponent(q)+"&km=50").then(r=>{if(!r.ok)throw 0;return r.json()}),stat()]).then(([w,s])=>{
+const raw=q=>Promise.allSettled([fetch(API+"?q="+encodeURIComponent(q)+"&km=50&verify=1").then(r=>{if(!r.ok)throw 0;return r.json()}),stat()]).then(([w,s])=>{
 const W=w.status=="fulfilled"?w.value:null,T=s.status=="fulfilled"?s.value:null,ws=nz(q).split(" ").filter(Boolean);
 const st=((T&&T.offres)||[]).filter(o=>!ws.length||ws.every(x=>nz(o.titre+" "+o.entreprise+" "+(o.description||"")).includes(x)));
 if(!W&&!(T&&T.offres&&T.offres.length))throw 0;

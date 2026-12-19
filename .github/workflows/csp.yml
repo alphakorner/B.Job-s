@@ -1,0 +1,19 @@
+name: Collecte offres publiques (Choisir le Service Public)
+on:
+  schedule: [{ cron: "17 4 * * *" }]   # chaque jour 04h17 UTC : revérifie que les offres sont toujours en ligne
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python collect_csp.py
+      - name: Publier offres-public.json
+        run: |
+          git config user.name "bjobs-bot"; git config user.email "bjobs-bot@users.noreply.github.com"
+          git add offres-public.json
+          git diff --cached --quiet || (git commit -m "offres publiques $(date -u +%F)" && git push)

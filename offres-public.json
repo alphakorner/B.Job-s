@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "csv_date": "2026-11-22",
- "genere": "2026-12-19T10:08:28.661458+00:00",
+ "genere": "2026-12-20T10:14:36.701037+00:00",
  "source_id": "867034a2-2fa1-41b4-bd39-c84691ea618f",
  "source": "offres-datagouv-20261122.csv",
  "offres": [
@@ -25,7 +25,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "CHARGE PREV RISQUES PROFESSIONNELS 3B/23",
@@ -47,7 +47,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT EN VOIRIE RESEAUX DIVERS EN REGIE INFRASTRUCTURE 1A/31",
@@ -69,7 +69,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "OPERATEUR FONCTION ENTREPO",
@@ -91,7 +91,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT D'ADMINISTRATION 1A/31",
@@ -113,7 +113,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT GESTION ADMINISTRATION PERSONNEL MILITAIRE 1B/32",
@@ -135,7 +135,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ASSISTANT GESTION ADMINISTRATION PERSONNEL MILITAIRE 3A/22",
@@ -157,7 +157,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé(e) de mission urbanisme, enjeux agricoles et naturels",
@@ -179,7 +179,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Gestionnaire financier 02-115 F/H",
@@ -201,7 +201,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Responsable du Pôle mobilité 12-050 F/H",
@@ -223,7 +223,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé.e d'études risques chargé du suivi des PAPI / PAPRICA",
@@ -245,7 +245,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Inspecteur environnement - Quotas CO2 / air 06-053 F/H",
@@ -267,7 +267,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "OPTRONICIEN SUPERIEUR",
@@ -289,7 +289,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - EDUCATION PHYSIQUE ET SPORTIVE - Secteur STRASBOURG",
@@ -311,7 +311,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "INTERPRETE DE CONFERENCE FRANCAIS-ANGLAIS",
@@ -333,7 +333,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Animateur en accueil de loisirs - MAIRIE D'OBERHAUSBERGEN",
@@ -355,7 +355,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - SUD ALSACE",
@@ -377,7 +377,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - SUD ALSACE",
@@ -399,7 +399,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "TECHNICIEN SIC DE SOUTIEN DE PROXIMITE",
@@ -421,7 +421,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent des interventions techniques polyvalent en milieu rural (h/f) - MAIRIE DE STEIGE",
@@ -443,7 +443,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - EDUCATION PHYSIQUE ET SPORTIVE - Secteur WISSEMBOURG",
@@ -465,7 +465,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - TRUCHTERSHEIM",
@@ -487,7 +487,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - TRUCHTERSHEIM",
@@ -509,7 +509,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - STRASBOURG",
@@ -531,7 +531,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - STRASBOURG",
@@ -553,7 +553,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HUNINGUE-ILLZACH",
@@ -575,7 +575,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HUNINGUE-ILLZACH",
@@ -597,7 +597,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Expert technique du MCO-T - Brouilleurs IED/ Lutte Anti-Drone",
@@ -619,7 +619,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Une ou un assistant d'élu F/H (poste n°A-5269) - COLLECTIVITE EUROPEENNE D'ALSACE",
@@ -641,7 +641,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ATSEM - MAIRIE DE HOERDT",
@@ -663,29 +663,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "PSYCHOLOGUE H/F EN UNITE EDUCATIVE MILIEU OUVERT",
-   "entreprise": "Direction de la protection judiciaire de la jeunesse - DIR-GRAND EST",
-   "lieu": "85 route des romains 67200 STRASBOURG",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-10T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Psychologue · Catégorie A (cadre) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2466670/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HAUT-RHIN",
@@ -707,7 +685,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - MASEVAUX",
@@ -729,7 +707,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "RESPONSABLE DE LA SECTION MANAGEMENT",
@@ -751,7 +729,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - ST AMARIN",
@@ -773,7 +751,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HAUT-RHIN",
@@ -795,7 +773,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - BAS-RHIN",
@@ -817,7 +795,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - BAS-RHIN",
@@ -839,7 +817,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - MASEVAUX",
@@ -861,7 +839,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - ST AMARIN",
@@ -883,7 +861,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Secrétaire général de mairie (h/f) - MAIRIE DE WOLXHEIM",
@@ -905,7 +883,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "CHEF - CHEFFE DE PROJET AIDES SOCIALES COMMUNALES - EUROMETROPOLE DE STRASBOURG",
@@ -927,7 +905,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent de médiathèque à mi-temps (h/f) - MAIRIE DE DRUSENHEIM",
@@ -949,29 +927,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Chef de cuisine au Lycée Europe Reims (poste n° 13432) - REGION GRAND EST",
-   "entreprise": "Conseils régionaux",
-   "lieu": "71 Avenue de l'Europe, Reims : 67070 Reims",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-17T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé de restauration, d'intendance · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261116001300/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ARCHITECTE TECHNIQUE - EUROMETROPOLE DE STRASBOURG",
@@ -993,7 +949,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "TRAVAILLEUR - TRAVAILLEUSE SOCIAL·E AUPRÈS DES PERSONNES SANS DOMICILE - EUROMETROPOLE DE STRASBOURG",
@@ -1015,7 +971,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT - AGENTE DE MAINTENANCE - EUROMETROPOLE DE STRASBOURG",
@@ -1037,29 +993,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Educateur citoyenneté (F/H)",
-   "entreprise": "Établissement Pour l'Insertion Dans l'Emploi (EPIDE)",
-   "lieu": "Strasbourg",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-18T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Educatrice spécialisée / Educateur spécialisé · Catégorie B (profession intermédiaire) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/EPIDE_2026-3309/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "GARDIEN - GARDIENNE DE PM / OPÉRATEUR - OPÉRATRICE AU POSTE DE COMMANDEMENT",
@@ -1081,7 +1015,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent d'entretien des locaux - REGION GRAND EST",
@@ -1103,7 +1037,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chef.fe de projet \"Revitalisation des centres bourgs\" (H/F) - Titulaire ou Contractuel",
@@ -1125,29 +1059,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Agent d'assainissement - SDEA",
-   "entreprise": "Etablissements publics de coopération intercommunale",
-   "lieu": "1 Rue de Rome - Espace Europ. de l Entreprise - SCHILTIGHEIM B.P. 10020 : 67013 Benfeld",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé de l'assainissement et de l'eau potable · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000657/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Coordinateur Partenariats, Europe et Communication du projet Life ADAPT'EST - REGION GRAND EST",
@@ -1169,7 +1081,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT-AGENTE DE BIBLIOTHÉQUE (MÉDIATHEQUE ANDRÉ MALRAUX) - EUROMETROPOLE DE STRASBOURG",
@@ -1191,51 +1103,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Agent technique polyvalent et suivi du parc automobile",
-   "entreprise": "Préfecture du Bas-Rhin",
-   "lieu": "PREFECTURE DU BAS-RHIN - STRASBOURG",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Gestionnaire logistique · Catégorie C (employé) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MINT_BS067ATC-128958/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Auxiliaire de puériculture (h/f) - MAIRIE DE BISCHHEIM",
-   "entreprise": "Communes",
-   "lieu": "37 route de bischwiller - b.p. 34 : 67801 Bischheim",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Assistante / Assistant d'éducation de la petite enfance · Catégorie B (profession intermédiaire) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000724/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ASSISTANT-ASSISTANTE DE BIBLIOTHÈQUE - OLYMPE DE GOUGES - EUROMETROPOLE DE STRASBOURG",
@@ -1257,51 +1125,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Chargé de l'instruction des dossiers ordre public",
-   "entreprise": "Préfecture du Bas-Rhin",
-   "lieu": "Préfecture du Bas-Rhin - Direction immigration et intégration - 67000 STRASBOURG",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé d'accueil, de relation et de service à l'usager · Catégorie B (profession intermédiaire) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MINT_BA067ATB-128912/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Agent des Espaces Verts - MAIRIE D'OSTWALD",
-   "entreprise": "Communes",
-   "lieu": "3 rue Albert Gerig - B.P. 10 : 67541 Ostwald",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé d'aménagement des espaces verts et de production végétale · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119001107/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "2026-6288 Agent d'entretien des locaux / Agent de restauration H/F - REGION GRAND EST",
@@ -1323,95 +1147,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Conducteur·trice de station d'épuration - SDEA",
-   "entreprise": "Etablissements publics de coopération intercommunale",
-   "lieu": "1 Rue de Rome - Espace Europ. de l Entreprise - SCHILTIGHEIM B.P. 10020 : 67013 Erstein",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé de l'assainissement et de l'eau potable · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000696/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "ATSEM - MAIRIE DE BOERSCH",
-   "entreprise": "Communes",
-   "lieu": "4 Rue du Moulin, Bœrsch : 67530 Bœrsch",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Animatrice / Animateur de relais assistantes maternelles · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000248/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Agent chargé de la surveillance des voies publiques (H/F) - MAIRIE DE MOLSHEIM",
-   "entreprise": "Communes",
-   "lieu": "17 place de l'hôtel de Ville : 67129 Molsheim",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Agente locale / Agent local de tranquillité publique · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000162/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "CDD - Technicien(ne) informatique de proximité au tribunal judiciaire du Havre",
-   "entreprise": "Direction des services judiciaires - CA ROUEN",
-   "lieu": "133 Boulevard de Strasbourg, 76600 LE HAVRE",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Technicienne / Technicien support utilisateurs · Catégorie B (profession intermédiaire) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2474682/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Adjoint du patrimoine - MAIRIE DE HOLTZHEIM",
@@ -1433,7 +1169,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Technicien(ne) étude travaux réseaux - SDEA",
@@ -1455,7 +1191,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Secrétaire général de mairie (h/f) - COMMUNE DE BOUXWILLER",
@@ -1477,7 +1213,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Monteur réseaux d'eau potable F/H - SDEA",
@@ -1499,7 +1235,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "CHAUFFEUR TRANSPORT A LA DEMANDE H/F - COMMUNAUTE DE COMMUNES DU PAYS DE SAVERNE",
@@ -1521,7 +1257,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "2026-6296 Peintre Solier - Agent Technique Spécialisé - Revêtement et Finition H/F",
@@ -1543,7 +1279,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Responsable d'ateliers (h/f) - MAIRIE DE ROUNTZENHEIM-AUENHEIM",
@@ -1565,7 +1301,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Responsable maintenance bâtiment - MAIRIE DE VENDENHEIM",
@@ -1587,7 +1323,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Assistant de Prévention F/H",
@@ -1609,7 +1345,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "RESPONSABLE DE TERRITOIRE - EUROMETROPOLE DE STRASBOURG",
@@ -1631,7 +1367,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Gestionnaire de paie H/F",
@@ -1653,7 +1389,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "PROFESSEUR·E EN DESIGN NUMÉRIQUE, INTERACTIF ET D’INFORMATION - HAUTE ECOLE DES ARTS DU RHIN",
@@ -1675,7 +1411,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé de mission Trame Verte et Bleue (TVB) H/F - COMMUNAUTE DE COMMUNES DU PAYS DE SAVERNE",
@@ -1697,7 +1433,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent d'entretien des locaux - MAIRIE DE SOUFFLENHEIM",
@@ -1719,7 +1455,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "2026-6297 Peintre Solier - Agent Technique Spécialisé - Revêtement et Finition H/F",
@@ -1741,7 +1477,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Directeur général de collectivité ou d'établissement public (h/f) - MAIRIE DE VENDENHEIM",
@@ -1763,7 +1499,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Une ou un Responsable d'opérations F/H (Poste n°I-3025) - COLLECTIVITE EUROPEENNE D'ALSACE",
@@ -1785,7 +1521,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   }
  ],
  "offres_brutes": [
@@ -1809,7 +1545,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - SCIENCES DE LA VIE ET DE LA TERRE - Clg Secteur Soultz /s forets",
@@ -1831,7 +1567,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Gestionnaire administratif(ve) formations/certifications, domaine animation",
@@ -1853,7 +1589,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT DE SECURITE",
@@ -1875,7 +1611,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "DRAJES adjoint (H/F)",
@@ -1897,7 +1633,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé(e) du contrôle interne financier",
@@ -1919,7 +1655,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT DE SECURITE",
@@ -1941,7 +1677,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "CHARGE PREV RISQUES PROFESSIONNELS 3B/23",
@@ -1963,7 +1699,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT EN VOIRIE RESEAUX DIVERS EN REGIE INFRASTRUCTURE 1A/31",
@@ -1985,7 +1721,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "67 - Conseiller(ère) principal(e) d'éducation - STRASBOURG",
@@ -2007,7 +1743,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "OPERATEUR FONCTION ENTREPO",
@@ -2029,7 +1765,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT D'ADMINISTRATION 1A/31",
@@ -2051,7 +1787,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT GESTION ADMINISTRATION PERSONNEL MILITAIRE 1B/32",
@@ -2073,7 +1809,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ASSISTANT ADMINISTRATIF ET FINANCES - gestionnaire pilotage budgétaire",
@@ -2095,7 +1831,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Infirmier(ère) scolaire",
@@ -2117,7 +1853,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - HOTELLERIE OPT TECHNIQUES CULINAIRES - P8510",
@@ -2139,7 +1875,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ANGLAIS - P0222 - ST LOUIS (68)",
@@ -2161,7 +1897,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ANGLAIS - P0222 - ST LOUIS (68)",
@@ -2183,7 +1919,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ANGLAIS - L0422 - Ste Marie aux Mines",
@@ -2205,7 +1941,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT LIQUIDATION",
@@ -2227,7 +1963,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ASSISTANT GESTION ADMINISTRATION PERSONNEL MILITAIRE 3A/22",
@@ -2249,7 +1985,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ANGLAIS - L0422 - Ste Marie aux Mines",
@@ -2271,7 +2007,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Responsable logistique et maintenance des bâtiments",
@@ -2293,7 +2029,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ANGLAIS - L0422 - St LOUIS",
@@ -2315,7 +2051,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ANGLAIS - L0422 - St LOUIS",
@@ -2337,7 +2073,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - SII OPTION INFORMATIQUE ET NUMERIQUE-BAS-RHIN - L1413",
@@ -2359,7 +2095,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - INDUSTRIES GRAPHIQUES - Bas-RHIN-P6100",
@@ -2381,7 +2117,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - SCIENCES ET TECHNIQUES MEDICO-SOCIALES - L7300 - 68 - ALTKIRCH",
@@ -2403,7 +2139,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé(e) de mission eau et biodiversité - Unité « accompagnement des grands projets »",
@@ -2425,7 +2161,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé(e) de mission urbanisme, enjeux agricoles et naturels",
@@ -2447,7 +2183,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Gestionnaire financier 02-115 F/H",
@@ -2469,7 +2205,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé de mission Espèces - Référent taxonomique 05-079 F/H",
@@ -2491,7 +2227,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Responsable du Pôle mobilité 12-050 F/H",
@@ -2513,7 +2249,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé de mission Evaluation environnementale 10-012 F/H",
@@ -2535,7 +2271,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé.e d'études risques chargé du suivi des PAPI / PAPRICA",
@@ -2557,7 +2293,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé(e) d'études en accessibilité ERP",
@@ -2579,7 +2315,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Adjoint au responsable du service des politiques sociales du logement",
@@ -2601,7 +2337,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé de mission Déplacements 12-056 F/H",
@@ -2623,7 +2359,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé de mission et adjoint pôle risques naturels 07-060bis F/H",
@@ -2645,7 +2381,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé(e) de prévention des risques",
@@ -2667,7 +2403,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Contrôleur polyvalent - SDC",
@@ -2689,7 +2425,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Inspecteur environnement - Quotas CO2 / air 06-053 F/H",
@@ -2711,7 +2447,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Secrétaire de la sous-commission départementale accessibilité",
@@ -2733,7 +2469,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Adjoint(e) au chef d'unité connaissance et analyses territoriales",
@@ -2755,7 +2491,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - SUD ALSACE",
@@ -2777,7 +2513,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - MASEVAUX",
@@ -2799,7 +2535,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - ILLKIRCH",
@@ -2821,7 +2557,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - SUD ALSACE",
@@ -2843,7 +2579,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - INGERSHEIM",
@@ -2865,7 +2601,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - INGERSHEIM",
@@ -2887,7 +2623,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ARTS APPLIQUES - L6500 - Lycée Le Corbusier",
@@ -2909,7 +2645,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - ILLKIRCH",
@@ -2931,7 +2667,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - MASEVAUX",
@@ -2953,7 +2689,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "OPTRONICIEN SUPERIEUR",
@@ -2975,7 +2711,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - INDUSTRIES GRAPHIQUES -BAS-RHIN- P6100",
@@ -2997,7 +2733,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Inspecteur(rice) de la radioprotection H/F",
@@ -3019,7 +2755,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "67 - Conseiller(ère) principal(e) d'éducation - STRASBOURG",
@@ -3041,7 +2777,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - EDUCATION PHYSIQUE ET SPORTIVE - Secteur STRASBOURG",
@@ -3063,7 +2799,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - EDUCATION PHYSIQUE ET SPORTIVE - Secteur DRUSENHEIM",
@@ -3085,7 +2821,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Assistant(e) de direction au secrétariat général",
@@ -3107,7 +2843,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "INTERPRETE DE CONFERENCE FRANCAIS-ANGLAIS",
@@ -3129,7 +2865,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "CHARGE DE PREVENTION DES RISQUES PROFESSIONNELS 2/21",
@@ -3151,7 +2887,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "CHARGE D'AFFAIRES",
@@ -3173,7 +2909,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Animateur en accueil de loisirs - MAIRIE D'OBERHAUSBERGEN",
@@ -3195,7 +2931,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - SUD ALSACE",
@@ -3217,7 +2953,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - SUD ALSACE",
@@ -3239,7 +2975,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "TECHNICIEN SIC DE SOUTIEN DE PROXIMITE",
@@ -3261,7 +2997,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Adjoint au chef.fe d'unité « accompagnement des grands projets »",
@@ -3283,7 +3019,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Instructeur permis plaisance et d'appui au pôle navigation",
@@ -3305,7 +3041,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Accompagnant(e) des élèves en situation de handicap - département Bas-Rhin",
@@ -3327,7 +3063,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - G.MECA MAINTENANCE SYST MECA ET AUTOMAT -BAS-RHIN- P4550",
@@ -3349,7 +3085,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - GENIE THERMIQUE - BAS-RHIN-P3100",
@@ -3371,7 +3107,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé(e) de prévention des risques",
@@ -3393,7 +3129,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - GENIE ELECTRIQUE OPTION ELECTROTECHNIQUE -BAS-RHIN-P5200",
@@ -3415,7 +3151,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent des interventions techniques polyvalent en milieu rural (h/f) - MAIRIE DE STEIGE",
@@ -3437,7 +3173,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - EDUCATION PHYSIQUE ET SPORTIVE - Secteur WISSEMBOURG",
@@ -3459,7 +3195,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ANGLAIS - L0422 - WOERTH",
@@ -3481,7 +3217,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - TRUCHTERSHEIM",
@@ -3503,7 +3239,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HAUT-RHIN",
@@ -3525,7 +3261,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HAUT-RHIN",
@@ -3547,7 +3283,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - TRUCHTERSHEIM",
@@ -3569,7 +3305,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - STRASBOURG",
@@ -3591,7 +3327,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - STRASBOURG",
@@ -3613,7 +3349,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Assistant(e) DDFPT - AIDE AU CHEF DE TRAVAUX -BAS-RHIN- P2001",
@@ -3635,7 +3371,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ANGLAIS - L0422 - WOERTH",
@@ -3657,7 +3393,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HUNINGUE-ILLZACH",
@@ -3679,7 +3415,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - EDUCATION PHYSIQUE ET SPORTIVE - Secteur ERSTEIN",
@@ -3701,7 +3437,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HUNINGUE-ILLZACH",
@@ -3723,7 +3459,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Directeur(trice) régional(e) académique adjoint(e) des systèmes d'information",
@@ -3745,7 +3481,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Expert technique du MCO-T - Brouilleurs IED/ Lutte Anti-Drone",
@@ -3767,7 +3503,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Une ou un assistant d'élu F/H (poste n°A-5269) - COLLECTIVITE EUROPEENNE D'ALSACE",
@@ -3789,7 +3525,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ATSEM - MAIRIE DE HOERDT",
@@ -3811,7 +3547,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - SCIENCES ET TECHNIQUES MEDICO-SOCIALES -BAS-RHIN- P7300",
@@ -3833,7 +3569,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent de la médiathèque F/H - MAIRIE DE ROSHEIM",
@@ -3855,29 +3591,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "PSYCHOLOGUE H/F EN UNITE EDUCATIVE MILIEU OUVERT",
-   "entreprise": "Direction de la protection judiciaire de la jeunesse - DIR-GRAND EST",
-   "lieu": "85 route des romains 67200 STRASBOURG",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-10T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Psychologue · Catégorie A (cadre) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2466670/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Aide de cuisine - agent polyvalent de restauration",
@@ -3899,7 +3613,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HAUT-RHIN",
@@ -3921,7 +3635,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - MASEVAUX",
@@ -3943,7 +3657,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "RESPONSABLE DE LA SECTION MANAGEMENT",
@@ -3965,7 +3679,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - ST AMARIN",
@@ -3987,7 +3701,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - HAUT-RHIN",
@@ -4009,7 +3723,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - BAS-RHIN",
@@ -4031,7 +3745,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - BAS-RHIN",
@@ -4053,7 +3767,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - LETTRES ALLEMAND - P0221 - MASEVAUX",
@@ -4075,7 +3789,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ALLEMAND - L0421 - ST AMARIN",
@@ -4097,7 +3811,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Secrétaire général de mairie (h/f) - MAIRIE DE WOLXHEIM",
@@ -4119,7 +3833,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chauffeur du directeur académique - DSDEN du Bas-Rhin",
@@ -4141,7 +3855,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "CHEF - CHEFFE DE PROJET AIDES SOCIALES COMMUNALES - EUROMETROPOLE DE STRASBOURG",
@@ -4163,7 +3877,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent de médiathèque à mi-temps (h/f) - MAIRIE DE DRUSENHEIM",
@@ -4185,29 +3899,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Chef de cuisine au Lycée Europe Reims (poste n° 13432) - REGION GRAND EST",
-   "entreprise": "Conseils régionaux",
-   "lieu": "71 Avenue de l'Europe, Reims : 67070 Reims",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-17T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé de restauration, d'intendance · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261116001300/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ARCHITECTE TECHNIQUE - EUROMETROPOLE DE STRASBOURG",
@@ -4229,7 +3921,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "TRAVAILLEUR - TRAVAILLEUSE SOCIAL·E AUPRÈS DES PERSONNES SANS DOMICILE - EUROMETROPOLE DE STRASBOURG",
@@ -4251,7 +3943,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT - AGENTE DE MAINTENANCE - EUROMETROPOLE DE STRASBOURG",
@@ -4273,51 +3965,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Educateur citoyenneté (F/H)",
-   "entreprise": "Établissement Pour l'Insertion Dans l'Emploi (EPIDE)",
-   "lieu": "Strasbourg",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-18T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Educatrice spécialisée / Educateur spécialisé · Catégorie B (profession intermédiaire) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/EPIDE_2026-3309/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Educateur citoyenneté (F/H)",
-   "entreprise": "Établissement Pour l'Insertion Dans l'Emploi (EPIDE)",
-   "lieu": "Strasbourg",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-18T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Educatrice spécialisée / Educateur spécialisé · Catégorie B (profession intermédiaire) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/EPIDE_2026-3308/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "GARDIEN - GARDIENNE DE PM / OPÉRATEUR - OPÉRATRICE AU POSTE DE COMMANDEMENT",
@@ -4339,7 +3987,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Secrétaire général(e) au collège de Hoerdt",
@@ -4361,7 +4009,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent d'entretien des locaux - REGION GRAND EST",
@@ -4383,7 +4031,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - SCIENCES PHYSIQUES ET CHIMIQUES - Secteur Séléstat - L1500",
@@ -4405,7 +4053,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chef.fe de projet \"Revitalisation des centres bourgs\" (H/F) - Titulaire ou Contractuel",
@@ -4427,29 +4075,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Agent d'assainissement - SDEA",
-   "entreprise": "Etablissements publics de coopération intercommunale",
-   "lieu": "1 Rue de Rome - Espace Europ. de l Entreprise - SCHILTIGHEIM B.P. 10020 : 67013 Benfeld",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé de l'assainissement et de l'eau potable · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000657/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Coordinateur Partenariats, Europe et Communication du projet Life ADAPT'EST - REGION GRAND EST",
@@ -4471,7 +4097,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "AGENT-AGENTE DE BIBLIOTHÉQUE (MÉDIATHEQUE ANDRÉ MALRAUX) - EUROMETROPOLE DE STRASBOURG",
@@ -4493,29 +4119,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Agent technique polyvalent et suivi du parc automobile",
-   "entreprise": "Préfecture du Bas-Rhin",
-   "lieu": "PREFECTURE DU BAS-RHIN - STRASBOURG",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Gestionnaire logistique · Catégorie C (employé) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MINT_BS067ATC-128958/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ANGLAIS - L0422 - HAGUENAU",
@@ -4537,7 +4141,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - ANGLAIS - L0422 - HAGUENAU",
@@ -4559,29 +4163,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Auxiliaire de puériculture (h/f) - MAIRIE DE BISCHHEIM",
-   "entreprise": "Communes",
-   "lieu": "37 route de bischwiller - b.p. 34 : 67801 Bischheim",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Assistante / Assistant d'éducation de la petite enfance · Catégorie B (profession intermédiaire) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000724/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "ASSISTANT-ASSISTANTE DE BIBLIOTHÈQUE - OLYMPE DE GOUGES - EUROMETROPOLE DE STRASBOURG",
@@ -4603,51 +4185,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Chargé de l'instruction des dossiers ordre public",
-   "entreprise": "Préfecture du Bas-Rhin",
-   "lieu": "Préfecture du Bas-Rhin - Direction immigration et intégration - 67000 STRASBOURG",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé d'accueil, de relation et de service à l'usager · Catégorie B (profession intermédiaire) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MINT_BA067ATB-128912/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Agent des Espaces Verts - MAIRIE D'OSTWALD",
-   "entreprise": "Communes",
-   "lieu": "3 rue Albert Gerig - B.P. 10 : 67541 Ostwald",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé d'aménagement des espaces verts et de production végétale · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119001107/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "2026-6288 Agent d'entretien des locaux / Agent de restauration H/F - REGION GRAND EST",
@@ -4669,95 +4207,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Conducteur·trice de station d'épuration - SDEA",
-   "entreprise": "Etablissements publics de coopération intercommunale",
-   "lieu": "1 Rue de Rome - Espace Europ. de l Entreprise - SCHILTIGHEIM B.P. 10020 : 67013 Erstein",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Chargée / Chargé de l'assainissement et de l'eau potable · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000696/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "ATSEM - MAIRIE DE BOERSCH",
-   "entreprise": "Communes",
-   "lieu": "4 Rue du Moulin, Bœrsch : 67530 Bœrsch",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Animatrice / Animateur de relais assistantes maternelles · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000248/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "Agent chargé de la surveillance des voies publiques (H/F) - MAIRIE DE MOLSHEIM",
-   "entreprise": "Communes",
-   "lieu": "17 place de l'hôtel de Ville : 67129 Molsheim",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Agente locale / Agent local de tranquillité publique · Catégorie C (employé) · Fonction Publique Territoriale",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O067261119000162/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
-  },
-  {
-   "titre": "CDD - Technicien(ne) informatique de proximité au tribunal judiciaire du Havre",
-   "entreprise": "Direction des services judiciaires - CA ROUEN",
-   "lieu": "133 Boulevard de Strasbourg, 76600 LE HAVRE",
-   "lat": null,
-   "lon": null,
-   "typeContrat": "",
-   "duree": "Emploi ouvert aux titulaires et aux contractuels",
-   "salaire": "",
-   "exp": "",
-   "date": "2026-11-19T00:00:00+00:00",
-   "echeance": "2026-12-19",
-   "description": "Technicienne / Technicien support utilisateurs · Catégorie B (profession intermédiaire) · Fonction Publique de l'Etat",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2474682/",
-   "secteur": "Fonction publique",
-   "rome": "",
-   "tt": false,
-   "source": "Choisir le Service Public",
-   "srcUrl": "https://choisirleservicepublic.gouv.fr",
-   "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Adjoint du patrimoine - MAIRIE DE HOLTZHEIM",
@@ -4779,7 +4229,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Technicien(ne) étude travaux réseaux - SDEA",
@@ -4801,7 +4251,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Secrétaire général de mairie (h/f) - COMMUNE DE BOUXWILLER",
@@ -4823,7 +4273,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Monteur réseaux d'eau potable F/H - SDEA",
@@ -4845,7 +4295,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "CHAUFFEUR TRANSPORT A LA DEMANDE H/F - COMMUNAUTE DE COMMUNES DU PAYS DE SAVERNE",
@@ -4867,7 +4317,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "2026-6296 Peintre Solier - Agent Technique Spécialisé - Revêtement et Finition H/F",
@@ -4889,7 +4339,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Responsable d'ateliers (h/f) - MAIRIE DE ROUNTZENHEIM-AUENHEIM",
@@ -4911,7 +4361,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Responsable maintenance bâtiment - MAIRIE DE VENDENHEIM",
@@ -4933,7 +4383,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Assistant de Prévention F/H",
@@ -4955,7 +4405,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "RESPONSABLE DE TERRITOIRE - EUROMETROPOLE DE STRASBOURG",
@@ -4977,7 +4427,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Enseignant(e) - MATHEMATIQUES - PHYSIQUES CHIMIE - Secteur HAGUENAU",
@@ -4999,7 +4449,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": false,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Gestionnaire de paie H/F",
@@ -5021,7 +4471,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "PROFESSEUR·E EN DESIGN NUMÉRIQUE, INTERACTIF ET D’INFORMATION - HAUTE ECOLE DES ARTS DU RHIN",
@@ -5043,7 +4493,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Chargé de mission Trame Verte et Bleue (TVB) H/F - COMMUNAUTE DE COMMUNES DU PAYS DE SAVERNE",
@@ -5065,7 +4515,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Agent d'entretien des locaux - MAIRIE DE SOUFFLENHEIM",
@@ -5087,7 +4537,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "2026-6297 Peintre Solier - Agent Technique Spécialisé - Revêtement et Finition H/F",
@@ -5109,7 +4559,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Directeur général de collectivité ou d'établissement public (h/f) - MAIRIE DE VENDENHEIM",
@@ -5131,7 +4581,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   },
   {
    "titre": "Une ou un Responsable d'opérations F/H (Poste n°I-3025) - COLLECTIVITE EUROPEENNE D'ALSACE",
@@ -5153,7 +4603,7 @@
    "source": "Choisir le Service Public",
    "srcUrl": "https://choisirleservicepublic.gouv.fr",
    "verifie": true,
-   "verifieLe": "2026-12-19T10:08:28.661458+00:00"
+   "verifieLe": "2026-12-20T10:14:36.701037+00:00"
   }
  ]
 }
